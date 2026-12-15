@@ -385,8 +385,8 @@ class UpdateActivity : Activity() {
                             if (!ApkInstaller.lastInstallUsedSession) armInstallProbe(button)
                         } else {
                             button.isEnabled = true
-                            button.text = if (file == null) "Download failed. Retry" else "Install failed. Retry"
-                            status.text = (ApkInstaller.lastError.ifEmpty { if (file == null) "Download failed. Check your network." else "The system didn't accept this install" }) +
+                            button.text = "Install failed. Retry"
+                            status.text = (ApkInstaller.lastError.ifEmpty { "The system didn't accept this install" }) +
                                 ". You can also tap \u201CManual download\u201D to install from GitHub Release."
                             progress?.visibility = View.GONE
                         }
