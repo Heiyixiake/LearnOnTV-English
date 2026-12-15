@@ -9,15 +9,15 @@ class ApkExporterTest {
 
     @Test
     fun displayNameKeepsVersionAndEndsWithApk() {
-        assertEquals("LearnOnTV-0.5.19.apk", ApkExporter.downloadDisplayName("0.5.19"))
-        assertEquals("LearnOnTV-0.5.19.apk", ApkExporter.downloadDisplayName("  0.5.19 "))
+        assertEquals("LearnOnTV-English-0.5.19.apk", ApkExporter.downloadDisplayName("0.5.19"))
+        assertEquals("LearnOnTV-English-0.5.19.apk", ApkExporter.downloadDisplayName("  0.5.19 "))
     }
 
     @Test
     fun displayNameSanitizesCharactersMediaStoreWouldReject() {
-        assertEquals("LearnOnTV-0.5.19-beta.apk", ApkExporter.downloadDisplayName("0.5.19 beta"))
-        assertEquals("LearnOnTV-1-2.apk", ApkExporter.downloadDisplayName("1/2"))
-        assertEquals("LearnOnTV-unknown.apk", ApkExporter.downloadDisplayName("   "))
+        assertEquals("LearnOnTV-English-0.5.19-beta.apk", ApkExporter.downloadDisplayName("0.5.19 beta"))
+        assertEquals("LearnOnTV-English-1-2.apk", ApkExporter.downloadDisplayName("1/2"))
+        assertEquals("LearnOnTV-English-unknown.apk", ApkExporter.downloadDisplayName("   "))
     }
 
     @Test

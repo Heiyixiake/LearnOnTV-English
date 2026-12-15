@@ -38,7 +38,7 @@ object ApkExporter {
      */
     internal fun downloadDisplayName(versionName: String): String {
         val clean = versionName.trim().ifEmpty { "unknown" }.replace(Regex("[^0-9A-Za-z._-]"), "-")
-        return "LearnOnTV-$clean.apk"
+        return "LearnOnTV-English-$clean.apk"
     }
 
     /**

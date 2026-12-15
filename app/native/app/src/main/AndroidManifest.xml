@@ -99,7 +99,7 @@
             android:excludeFromRecents="true"
             android:launchMode="singleTask"
             android:screenOrientation="unspecified"
-            android:taskAffinity="com.learnontv.tv.gate"
+            android:taskAffinity="com.learnontv.en.tv.gate"
             android:theme="@style/AppTheme" />
 
         <activity android:name=".EducationalVideoActivity" android:exported="false" android:configChanges="orientation|screenSize" />
