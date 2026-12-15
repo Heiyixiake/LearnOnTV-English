@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>LearnOnTV · LAN API</title>
+  <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
+  <style>
+    :root {
+      --sotv-bg: #f7f8fa;
+      --sotv-surface: #ffffff;
+      --sotv-text: #1f2933;
+      --sotv-muted: #5b6773;
+      --sotv-border: #dde2e8;
+      --sotv-accent: #2f6feb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --sotv-bg: #14171c;
+        --sotv-surface: #1b1f26;
+        --sotv-text: #e6e9ee;
+        --sotv-muted: #9aa5b1;
+        --sotv-border: #2c323b;
+        --sotv-accent: #7aa7ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--sotv-bg);
+      color: var(--sotv-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .page-header {
+      padding: 28px 24px 22px;
+      background: var(--sotv-surface);
+      border-bottom: 1px solid var(--sotv-border);
+    }
+    .page-header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--sotv-accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .08em;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+    .lead {
+      max-width: 780px;
+      margin: 10px 0 0;
+      color: var(--sotv-muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    .lead code {
+      padding: 1px 5px;
+      border: 1px solid var(--sotv-border);
+      border-radius: 5px;
+      background: var(--sotv-bg);
+      font-size: 12px;
+    }
+    #swagger-ui {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 8px 16px 48px;
+    }
+    #swagger-ui .topbar { display: none; }
+    #swagger-ui .info { margin: 24px 0 12px; }
+    #swagger-ui .info .title { color: var(--sotv-text); }
+    .load-error {
+      display: none;
+      max-width: 760px;
+      margin: 24px auto;
+      padding: 16px 18px;
+      border: 1px solid #d9534f;
+      border-radius: 10px;
+      background: #fff5f5;
+      color: #8a1f1b;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    @media (prefers-color-scheme: dark) {
+      .load-error { background: #2a1618; color: #ffb4ae; border-color: #7a2a2a; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="page-header-inner">
+      <p class="eyebrow">LearnOnTV · LAN HTTP API</p>
+      <h1>LearnOnTV · LAN API</h1>
+      <p class="lead">
+        Interactive documentation for the device's LAN HTTP endpoints. The default address is <code>http://192.168.1.10:8099</code>;
+        change it in the servers dropdown below to your TV or tablet's IP address. This document only describes device endpoints on
+        the same local network. Page styles load from the unpkg CDN, so the first open needs internet access; the API itself works
+        offline and never goes through the cloud.
+      </p>
+    </div>
+  </header>
+
+  <div id="load-error" class="load-error">
+    Failed to load Swagger UI or <code>openapi.yaml</code>. Make sure this page and <code>openapi.yaml</code> are in the same
+    directory and the browser can reach the unpkg CDN. If you opened this via <code>file://</code>, serve this directory from a
+    local static web server instead.
+  </div>
+
+  <div id="swagger-ui"></div>
+
+  <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+  <script>
+    (function () {
+      var errorBox = document.getElementById('load-error');
+      if (!window.SwaggerUIBundle) {
+        errorBox.style.display = 'block';
+        return;
+      }
+      try {
+        window.ui = SwaggerUIBundle({
+          url: './openapi.yaml',
+          dom_id: '#swagger-ui',
+          deepLinking: true,
+          docExpansion: 'none',
+          defaultModelsExpandDepth: 1,
+          defaultModelExpandDepth: 1,
+          displayRequestDuration: true,
+          filter: true,
+          persistAuthorization: true,
+          tryItOutEnabled: true,
+          validatorUrl: null,
+          presets: [SwaggerUIBundle.presets.apis],
+          layout: 'BaseLayout',
+          onComplete: function () {
+            if (location.protocol === 'file:') {
+              errorBox.style.display = 'block';
+              errorBox.textContent = 'You opened this file via file://, and browsers usually block reading openapi.yaml that way. Start a static server in this directory and open it from there, for example: python -m http.server 8000.';
+            }
+          }
+        });
+      } catch (e) {
+        errorBox.style.display = 'block';
+        errorBox.textContent = 'Failed to initialize Swagger UI: ' + (e && e.message ? e.message : e);
+      }
+    })();
+  </script>
+</body>
+</html>

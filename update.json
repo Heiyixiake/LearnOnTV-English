@@ -1,0 +1,27 @@
+{
+  "version": "0.6.9",
+  "versionCode": 77,
+  "force": false,
+  "notes": "LearnOnTV English Edition\n\n- Fully English interface across all apps and the parent web panel\n- English read-aloud by default (Edge TTS / Azure / Aliyun / system TTS with en-US voices)\n- Built-in and online question banks written for international curricula: Math, English Language Arts, Science, Social Studies and English Listening (Grades 1-6), with en-US read-aloud tags\n- New English question bank repository: https://github.com/Heiyixiake/LearnOnTV-English-banks\n- First-run welcome page: scan to install the Parent app, set up permissions on this TV, start learning right away, or exit to the TV home screen\n- Optional admin password: created only when you open Parent Settings; studying does not need a password\n- Parent app focuses on enabling TV permissions over wireless ADB; it no longer pushes APKs to the TV\n- All APKs are published under the fixed en-build release tag so direct download links stay valid\n- Installs alongside the Chinese edition (package ids com.learnontv.en.tv / com.learnontv.en.mobile / com.learnontv.en.parent)",
+  "publishedAt": "2026-12-15T10:00:00.000Z",
+  "assets": {
+    "tv": {
+      "name": "LearnOnTV-English-TV.apk",
+      "url": "https://github.com/Heiyixiake/LearnOnTV-English/releases/download/en-build/LearnOnTV-English-TV.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "mobile": {
+      "name": "LearnOnTV-English-Mobile.apk",
+      "url": "https://github.com/Heiyixiake/LearnOnTV-English/releases/download/en-build/LearnOnTV-English-Mobile.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "parent": {
+      "name": "LearnOnTV-English-Parent.apk",
+      "url": "https://github.com/Heiyixiake/LearnOnTV-English/releases/download/en-build/LearnOnTV-English-Parent.apk",
+      "sha256": "",
+      "size": 0
+    }
+  }
+}

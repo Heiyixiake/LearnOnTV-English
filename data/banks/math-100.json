@@ -1,0 +1,521 @@
+{
+  "name": "Mental Math within 100",
+  "version": 2,
+  "author": "LearnOnTV",
+  "license": "CC BY 4.0",
+  "description": "Thirty quick addition and subtraction questions within 100.",
+  "subject": "Math",
+  "level": "Grade 2",
+  "items": [
+    {
+      "type": "single",
+      "q": "23 + 15 = ?",
+      "a": [
+        "39",
+        "37",
+        "48",
+        "38"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "23 + 15 = 38.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "46 + 27 = ?",
+      "a": [
+        "73",
+        "83",
+        "72",
+        "74"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "46 + 27 = 73.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "58 + 19 = ?",
+      "a": [
+        "77",
+        "76",
+        "78",
+        "87"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "58 + 19 = 77.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "34 + 48 = ?",
+      "a": [
+        "83",
+        "92",
+        "82",
+        "81"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "34 + 48 = 82.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "65 + 29 = ?",
+      "a": [
+        "93",
+        "95",
+        "104",
+        "94"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "65 + 29 = 94.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "17 + 66 = ?",
+      "a": [
+        "82",
+        "83",
+        "84",
+        "93"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "17 + 66 = 83.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "39 + 45 = ?",
+      "a": [
+        "85",
+        "94",
+        "83",
+        "84"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "39 + 45 = 84.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "52 + 36 = ?",
+      "a": [
+        "89",
+        "98",
+        "88",
+        "87"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "52 + 36 = 88.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "28 + 57 = ?",
+      "a": [
+        "86",
+        "85",
+        "95",
+        "84"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "28 + 57 = 85.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "44 + 47 = ?",
+      "a": [
+        "92",
+        "101",
+        "91",
+        "90"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "44 + 47 = 91.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "71 + 18 = ?",
+      "a": [
+        "99",
+        "90",
+        "88",
+        "89"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "71 + 18 = 89.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "16 + 64 = ?",
+      "a": [
+        "80",
+        "81",
+        "90",
+        "79"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "16 + 64 = 80.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "62 - 25 = ?",
+      "a": [
+        "39",
+        "38",
+        "37",
+        "47"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "62 - 25 = 37.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "81 - 46 = ?",
+      "a": [
+        "45",
+        "36",
+        "35",
+        "37"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "81 - 46 = 35.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "73 - 38 = ?",
+      "a": [
+        "36",
+        "37",
+        "35",
+        "45"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "73 - 38 = 35.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "90 - 54 = ?",
+      "a": [
+        "46",
+        "37",
+        "36",
+        "38"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "90 - 54 = 36.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "55 - 28 = ?",
+      "a": [
+        "37",
+        "29",
+        "28",
+        "27"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "55 - 28 = 27.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "100 - 63 = ?",
+      "a": [
+        "39",
+        "47",
+        "38",
+        "37"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "100 - 63 = 37.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "74 - 49 = ?",
+      "a": [
+        "25",
+        "35",
+        "26",
+        "27"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "74 - 49 = 25.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "83 - 57 = ?",
+      "a": [
+        "26",
+        "36",
+        "28",
+        "27"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "83 - 57 = 26.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "68 - 39 = ?",
+      "a": [
+        "29",
+        "31",
+        "30",
+        "39"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "68 - 39 = 29.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "45 - 18 = ?",
+      "a": [
+        "29",
+        "37",
+        "28",
+        "27"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "45 - 18 = 27.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "96 - 58 = ?",
+      "a": [
+        "39",
+        "40",
+        "48",
+        "38"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "96 - 58 = 38.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "70 - 43 = ?",
+      "a": [
+        "27",
+        "28",
+        "29",
+        "37"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "70 - 43 = 27.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "20 + 30 - 15 = ?",
+      "a": [
+        "45",
+        "35",
+        "37",
+        "25"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "20 + 30 = 50, then 50 - 15 = 35.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "50 + 25 - 18 = ?",
+      "a": [
+        "59",
+        "67",
+        "57",
+        "47"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "50 + 25 = 75, then 75 - 18 = 57.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "80 + 40 - 25 = ?",
+      "a": [
+        "105",
+        "97",
+        "85",
+        "95"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "80 + 40 = 120, then 120 - 25 = 95.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "36 + 24 - 17 = ?",
+      "a": [
+        "45",
+        "53",
+        "43",
+        "33"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "36 + 24 = 60, then 60 - 17 = 43.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "64 + 18 - 30 = ?",
+      "a": [
+        "54",
+        "42",
+        "62",
+        "52"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "64 + 18 = 82, then 82 - 30 = 52.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    },
+    {
+      "type": "single",
+      "q": "45 + 35 - 27 = ?",
+      "a": [
+        "53",
+        "43",
+        "55",
+        "63"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "45 + 35 = 80, then 80 - 27 = 53.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 2",
+      "bank": "Mental Math within 100"
+    }
+  ]
+}

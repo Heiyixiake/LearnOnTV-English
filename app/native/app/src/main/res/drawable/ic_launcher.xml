@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LearnOnTV 学习端图标：蓝色圆角底 + 白色 L + 琥珀色播放键 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M28,6 H80 A22,22 0 0 1 102,28 V80 A22,22 0 0 1 80,102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M28,6 H54 V102 H28 A22,22 0 0 1 6,80 V28 A22,22 0 0 1 28,6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28 H46 V62 H74 V74 H34 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M62,30 L80,39.5 L62,49 Z" />
+</vector>

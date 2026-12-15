@@ -1,0 +1,674 @@
+[
+  {
+    "q": "7 + 5 = ?",
+    "a": [
+      "12",
+      "13",
+      "11",
+      "2"
+    ],
+    "k": 0,
+    "tip": "Make ten first: 7 + 3 = 10, then 10 + 2 = 12.",
+    "subject": "Math",
+    "level": "Grade 1",
+    "difficulty": 1
+  },
+  {
+    "q": "15 - 8 = ?",
+    "a": [
+      "8",
+      "6",
+      "9",
+      "7"
+    ],
+    "k": 3,
+    "tip": "Think 8 + 7 = 15, so 15 - 8 = 7.",
+    "subject": "Math",
+    "level": "Grade 1",
+    "difficulty": 1
+  },
+  {
+    "q": "Which number is greater: 47 or 39?",
+    "a": [
+      "They are equal",
+      "39",
+      "47",
+      "Neither"
+    ],
+    "k": 2,
+    "tip": "47 has 4 tens and 39 has 3 tens, so 47 is greater.",
+    "subject": "Math",
+    "level": "Grade 1",
+    "difficulty": 1
+  },
+  {
+    "q": "3 + 4 + 2 = ?",
+    "a": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "k": 2,
+    "tip": "Add 3 + 4 = 7 first, then 7 + 2 = 9.",
+    "subject": "Math",
+    "level": "Grade 1",
+    "difficulty": 1
+  },
+  {
+    "q": "38 + 27 = ?",
+    "a": [
+      "65",
+      "64",
+      "66",
+      "55"
+    ],
+    "k": 0,
+    "tip": "Add tens: 30 + 20 = 50. Add ones: 8 + 7 = 15. Then 50 + 15 = 65.",
+    "subject": "Math",
+    "level": "Grade 2",
+    "difficulty": 1
+  },
+  {
+    "q": "74 - 46 = ?",
+    "a": [
+      "30",
+      "28",
+      "38",
+      "27"
+    ],
+    "k": 1,
+    "tip": "74 - 40 = 34, then 34 - 6 = 28.",
+    "subject": "Math",
+    "level": "Grade 2",
+    "difficulty": 1
+  },
+  {
+    "q": "6 × 3 = ?",
+    "a": [
+      "9",
+      "15",
+      "18",
+      "21"
+    ],
+    "k": 2,
+    "tip": "6 × 3 means 3 groups of 6, or 6 + 6 + 6 = 18.",
+    "subject": "Math",
+    "level": "Grade 2",
+    "difficulty": 1
+  },
+  {
+    "q": "4 + 4 + 4 = 3 × ___",
+    "a": [
+      "12",
+      "3",
+      "4",
+      "8"
+    ],
+    "k": 2,
+    "tip": "Adding three equal groups of 4 is the same as 3 × 4.",
+    "subject": "Math",
+    "level": "Grade 2",
+    "difficulty": 2
+  },
+  {
+    "q": "7 × 8 = ?",
+    "a": [
+      "56",
+      "48",
+      "54",
+      "64"
+    ],
+    "k": 0,
+    "tip": "7 × 8 = 56.",
+    "subject": "Math",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "9 × 6 = ?",
+    "a": [
+      "56",
+      "45",
+      "63",
+      "54"
+    ],
+    "k": 3,
+    "tip": "9 × 6 = 54.",
+    "subject": "Math",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "63 ÷ 7 = ?",
+    "a": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "k": 0,
+    "tip": "7 × 9 = 63, so 63 ÷ 7 = 9.",
+    "subject": "Math",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "48 ÷ 6 = ?",
+    "a": [
+      "9",
+      "6",
+      "7",
+      "8"
+    ],
+    "k": 3,
+    "tip": "6 × 8 = 48, so 48 ÷ 6 = 8.",
+    "subject": "Math",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "24 × 6 = ?",
+    "a": [
+      "138",
+      "124",
+      "144",
+      "154"
+    ],
+    "k": 2,
+    "tip": "24 × 6 = (20 × 6) + (4 × 6) = 120 + 24 = 144.",
+    "subject": "Math",
+    "level": "Grade 4",
+    "difficulty": 1
+  },
+  {
+    "q": "135 × 4 = ?",
+    "a": [
+      "540",
+      "504",
+      "440",
+      "560"
+    ],
+    "k": 0,
+    "tip": "100 × 4 = 400, 30 × 4 = 120, 5 × 4 = 20. 400 + 120 + 20 = 540.",
+    "subject": "Math",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "312 ÷ 4 = ?",
+    "a": [
+      "78",
+      "88",
+      "80",
+      "72"
+    ],
+    "k": 0,
+    "tip": "4 × 78 = 312, so 312 ÷ 4 = 78.",
+    "subject": "Math",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "What is the remainder when 47 is divided by 5?",
+    "a": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "k": 3,
+    "tip": "5 × 9 = 45, and 47 - 45 = 2.",
+    "subject": "Math",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "0.6 + 0.75 = ?",
+    "a": [
+      "1.31",
+      "1.35",
+      "0.81",
+      "1.45"
+    ],
+    "k": 1,
+    "tip": "Line up the decimal points: 0.60 + 0.75 = 1.35.",
+    "subject": "Math",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "3.2 - 1.45 = ?",
+    "a": [
+      "1.85",
+      "2.25",
+      "1.65",
+      "1.75"
+    ],
+    "k": 3,
+    "tip": "3.20 - 1.45 = 1.75.",
+    "subject": "Math",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "0.4 × 7 = ?",
+    "a": [
+      "2.8",
+      "0.28",
+      "28",
+      "3.1"
+    ],
+    "k": 0,
+    "tip": "4 tenths × 7 = 28 tenths = 2.8.",
+    "subject": "Math",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "4.8 ÷ 6 = ?",
+    "a": [
+      "8",
+      "1.2",
+      "0.08",
+      "0.8"
+    ],
+    "k": 3,
+    "tip": "48 tenths ÷ 6 = 8 tenths = 0.8.",
+    "subject": "Math",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "A recipe uses 2 cups of flour for every 3 cups of milk. If you use 6 cups of milk, how many cups of flour do you need?",
+    "a": [
+      "9",
+      "4",
+      "3",
+      "6"
+    ],
+    "k": 1,
+    "tip": "The ratio is 2:3. Multiplying both parts by 2 gives 4:6, so 4 cups of flour.",
+    "subject": "Math",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "A car travels 180 miles in 3 hours. What is its unit rate in miles per hour?",
+    "a": [
+      "60 mph",
+      "540 mph",
+      "50 mph",
+      "90 mph"
+    ],
+    "k": 0,
+    "tip": "180 ÷ 3 = 60 miles per hour.",
+    "subject": "Math",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "What is 20% of 150?",
+    "a": [
+      "20",
+      "75",
+      "30",
+      "3"
+    ],
+    "k": 2,
+    "tip": "10% of 150 is 15, so 20% is 30.",
+    "subject": "Math",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "What is 3/5 as a percent?",
+    "a": [
+      "35%",
+      "53%",
+      "30%",
+      "60%"
+    ],
+    "k": 3,
+    "tip": "3 ÷ 5 = 0.6 = 60%.",
+    "subject": "Math",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "Read: Mia planted a seed in a cup. Every morning she gave it water and set it on the sunny windowsill. After a week, a small green shoot appeared.\nWhat did Mia do every morning?",
+    "a": [
+      "She watered the seed and put it in the sun.",
+      "She forgot about the seed.",
+      "She moved the cup to a dark closet.",
+      "She picked a flower."
+    ],
+    "k": 0,
+    "tip": "The passage says she gave it water and set it on the sunny windowsill every morning.",
+    "subject": "English Language Arts",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "Read: Mia planted a seed in a cup. Every morning she gave it water and set it on the sunny windowsill. After a week, a small green shoot appeared.\nWhy did Mia put the cup on the windowsill?",
+    "a": [
+      "So the seed would get sunlight.",
+      "So the cup would stay cold.",
+      "So the seed would stay dry.",
+      "So her cat could not see it."
+    ],
+    "k": 0,
+    "tip": "Windowsills are sunny places, and plants need sunlight to grow.",
+    "subject": "English Language Arts",
+    "level": "Grade 3",
+    "difficulty": 2
+  },
+  {
+    "q": "Read: Mia planted a seed in a cup. Every morning she gave it water and set it on the sunny windowsill. After a week, a small green shoot appeared.\nWhich word from the passage means about the same as 'sprout'?",
+    "a": [
+      "shoot",
+      "seed",
+      "cup",
+      "week"
+    ],
+    "k": 0,
+    "tip": "A shoot is a young plant that has just started to grow, like a sprout.",
+    "subject": "English Language Arts",
+    "level": "Grade 3",
+    "difficulty": 2
+  },
+  {
+    "q": "Choose the plural of 'box'.",
+    "a": [
+      "box",
+      "boxs",
+      "boxes",
+      "boxies"
+    ],
+    "k": 2,
+    "tip": "Words ending in x add -es to make the plural: boxes.",
+    "subject": "English Language Arts",
+    "level": "Grade 3",
+    "difficulty": 1
+  },
+  {
+    "q": "What does the simile 'as brave as a lion' mean?",
+    "a": [
+      "strong like a lion",
+      "as loud as a lion",
+      "very brave",
+      "afraid of lions"
+    ],
+    "k": 2,
+    "tip": "A simile compares two things using 'as' or 'like'. Here it means someone is very brave.",
+    "subject": "English Language Arts",
+    "level": "Grade 5",
+    "difficulty": 1
+  },
+  {
+    "q": "'The wind whispered through the trees' is an example of which figure of speech?",
+    "a": [
+      "metaphor",
+      "hyperbole",
+      "personification",
+      "simile"
+    ],
+    "k": 2,
+    "tip": "Personification gives human actions to non-human things: the wind cannot really whisper.",
+    "subject": "English Language Arts",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "'Her smile was sunshine' is an example of which figure of speech?",
+    "a": [
+      "simile",
+      "alliteration",
+      "personification",
+      "metaphor"
+    ],
+    "k": 3,
+    "tip": "A metaphor compares two things directly without using 'like' or 'as'.",
+    "subject": "English Language Arts",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "'I'm so hungry I could eat a horse' is an example of which figure of speech?",
+    "a": [
+      "simile",
+      "onomatopoeia",
+      "metaphor",
+      "hyperbole"
+    ],
+    "k": 3,
+    "tip": "Hyperbole is an extreme exaggeration used for emphasis.",
+    "subject": "English Language Arts",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "Which of these is a producer?",
+    "a": [
+      "Rabbit",
+      "Grass",
+      "Owl",
+      "Fox"
+    ],
+    "k": 1,
+    "tip": "Producers make their own food using sunlight. Grass is a plant, so it is a producer.",
+    "subject": "Science",
+    "level": "Grade 4",
+    "difficulty": 1
+  },
+  {
+    "q": "An animal that eats only plants is called a ___",
+    "a": [
+      "omnivore",
+      "herbivore",
+      "carnivore",
+      "decomposer"
+    ],
+    "k": 1,
+    "tip": "Herbivores eat only plants. Carnivores eat animals and omnivores eat both.",
+    "subject": "Science",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "Which of these is a decomposer?",
+    "a": [
+      "Oak tree",
+      "Butterfly",
+      "Hawk",
+      "Mushroom"
+    ],
+    "k": 3,
+    "tip": "Fungi such as mushrooms break down dead plants and animals, so they are decomposers.",
+    "subject": "Science",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "What do plants need to make their own food?",
+    "a": [
+      "Sunlight, water, and carbon dioxide",
+      "Meat and water",
+      "Only soil",
+      "Darkness and sand"
+    ],
+    "k": 0,
+    "tip": "Plants use sunlight, water, and carbon dioxide from the air to make food in a process called photosynthesis.",
+    "subject": "Science",
+    "level": "Grade 4",
+    "difficulty": 2
+  },
+  {
+    "q": "What is the basic unit of life?",
+    "a": [
+      "Organ",
+      "Mineral",
+      "Atom",
+      "Cell"
+    ],
+    "k": 3,
+    "tip": "All living things are made of cells, the smallest unit that can carry out life processes.",
+    "subject": "Science",
+    "level": "Grade 6",
+    "difficulty": 1
+  },
+  {
+    "q": "Which part of a cell controls what goes in and out?",
+    "a": [
+      "Nucleus",
+      "Cytoplasm",
+      "Chloroplast",
+      "Cell membrane"
+    ],
+    "k": 3,
+    "tip": "The cell membrane is like a gatekeeper around the cell.",
+    "subject": "Science",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "Which part of the cell contains DNA and controls the cell's activities?",
+    "a": [
+      "Nucleus",
+      "Vacuole",
+      "Cell wall",
+      "Cell membrane"
+    ],
+    "k": 0,
+    "tip": "The nucleus is the control center of the cell and holds the genetic material (DNA).",
+    "subject": "Science",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "Which body system carries oxygen to the cells of the body?",
+    "a": [
+      "Nervous system",
+      "Skeletal system",
+      "Circulatory system",
+      "Digestive system"
+    ],
+    "k": 2,
+    "tip": "The heart, blood, and blood vessels make up the circulatory system, which transports oxygen and nutrients.",
+    "subject": "Science",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "Who was the first President of the United States?",
+    "a": [
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "John Adams",
+      "George Washington"
+    ],
+    "k": 3,
+    "tip": "George Washington served as the first U.S. President from 1789 to 1797.",
+    "subject": "Social Studies",
+    "level": "Grade 5",
+    "difficulty": 1
+  },
+  {
+    "q": "In which year was the Declaration of Independence adopted?",
+    "a": [
+      "1865",
+      "1776",
+      "1789",
+      "1620"
+    ],
+    "k": 1,
+    "tip": "The Continental Congress adopted the Declaration of Independence on July 4, 1776.",
+    "subject": "Social Studies",
+    "level": "Grade 5",
+    "difficulty": 1
+  },
+  {
+    "q": "Who wrote the Declaration of Independence?",
+    "a": [
+      "George Washington",
+      "Benjamin Franklin",
+      "James Madison",
+      "Thomas Jefferson"
+    ],
+    "k": 3,
+    "tip": "Thomas Jefferson was the main author of the Declaration of Independence.",
+    "subject": "Social Studies",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "What is the supreme law of the United States?",
+    "a": [
+      "The Mayflower Compact",
+      "The Bill of Rights",
+      "The Constitution",
+      "The Declaration of Independence"
+    ],
+    "k": 2,
+    "tip": "The U.S. Constitution is the supreme law of the land; all other laws must follow it.",
+    "subject": "Social Studies",
+    "level": "Grade 5",
+    "difficulty": 2
+  },
+  {
+    "q": "Which ancient civilization built the pyramids of Giza?",
+    "a": [
+      "Ancient Egypt",
+      "Ancient Rome",
+      "Ancient China",
+      "Ancient Greece"
+    ],
+    "k": 0,
+    "tip": "The pyramids of Giza were built in ancient Egypt as tombs for pharaohs.",
+    "subject": "Social Studies",
+    "level": "Grade 6",
+    "difficulty": 1
+  },
+  {
+    "q": "Which ancient civilization developed cuneiform writing?",
+    "a": [
+      "Ancient Sumer in Mesopotamia",
+      "Ancient Greece",
+      "Ancient Egypt",
+      "Ancient Rome"
+    ],
+    "k": 0,
+    "tip": "Cuneiform, one of the earliest writing systems, was developed by the Sumerians in Mesopotamia.",
+    "subject": "Social Studies",
+    "level": "Grade 6",
+    "difficulty": 2
+  },
+  {
+    "q": "Which ancient civilization is known for the city-states of Athens and Sparta?",
+    "a": [
+      "Persia",
+      "Ancient Greece",
+      "Ancient Egypt",
+      "Ancient Rome"
+    ],
+    "k": 1,
+    "tip": "Athens and Sparta were two of the most famous city-states of ancient Greece.",
+    "subject": "Social Studies",
+    "level": "Grade 6",
+    "difficulty": 1
+  },
+  {
+    "q": "Which ancient city was famous for the Colosseum?",
+    "a": [
+      "Cairo",
+      "Babylon",
+      "Rome",
+      "Athens"
+    ],
+    "k": 2,
+    "tip": "The Colosseum was a large amphitheater built in ancient Rome.",
+    "subject": "Social Studies",
+    "level": "Grade 6",
+    "difficulty": 1
+  }
+]

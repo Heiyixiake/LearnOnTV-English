@@ -1,0 +1,215 @@
+{
+  "name": "English Basics (Words + Grammar)",
+  "version": 2,
+  "author": "LearnOnTV",
+  "license": "CC BY 4.0",
+  "description": "Everyday English words, plurals, pronouns, and simple grammar.",
+  "subject": "English Language Arts",
+  "level": "Grade 2",
+  "items": [
+    {
+      "type": "single",
+      "q": "Which word means a place where you can borrow books?",
+      "a": [
+        "hospital",
+        "bakery",
+        "library",
+        "gym"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "A library is a place where you can borrow and read books.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct sentence: 'She ___ to school every day.'",
+      "a": [
+        "going",
+        "go",
+        "gone",
+        "goes"
+      ],
+      "k": 3,
+      "difficulty": 2,
+      "tip": "With 'she' in the simple present tense, add -es to 'go': she goes.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "What is the plural of 'book'?",
+      "a": [
+        "books",
+        "bookies",
+        "bookes",
+        "book"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Add -s to most nouns to make them plural: book → books.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "Which word is a greeting?",
+      "a": [
+        "Please",
+        "Goodbye",
+        "Sorry",
+        "Hello"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "'Hello' is used when you meet someone.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "What color is a clear daytime sky?",
+      "a": [
+        "Purple",
+        "Brown",
+        "Blue",
+        "Green"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "On a clear day the sky looks blue.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "What is the opposite of 'big'?",
+      "a": [
+        "tall",
+        "small",
+        "wide",
+        "large"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Small means the opposite of big.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "Which sentence asks a question?",
+      "a": [
+        "I live here.",
+        "Close the door.",
+        "Where do you live?",
+        "What a nice day!"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "A question asks something and ends with a question mark.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "What is the past tense of 'eat'?",
+      "a": [
+        "eats",
+        "eated",
+        "ate",
+        "eating"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "'Eat' is an irregular verb. Its past tense is 'ate'.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "How do you spell the number 8?",
+      "a": [
+        "ate",
+        "eight",
+        "eigth",
+        "eiht"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "The number 8 is spelled e-i-g-h-t.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "Choose the correct pronoun: '___ am a student.'",
+      "a": [
+        "Me",
+        "My",
+        "I",
+        "Mine"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "Use the subject pronoun 'I' before the verb 'am'.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "Which day comes after Monday?",
+      "a": [
+        "Sunday",
+        "Wednesday",
+        "Tuesday",
+        "Friday"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The days in order are Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    },
+    {
+      "type": "single",
+      "q": "What does 'thank you' mean?",
+      "a": [
+        "A way to say goodbye",
+        "A way to apologize",
+        "A way to ask a question",
+        "An expression of thanks"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "'Thank you' is used to show gratitude.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 2",
+      "bank": "English Basics"
+    }
+  ]
+}

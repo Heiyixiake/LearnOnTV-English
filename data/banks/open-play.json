@@ -1,0 +1,392 @@
+{
+  "name": "Open Question Types - Sample",
+  "version": 2,
+  "author": "LearnOnTV",
+  "license": "CC BY 4.0",
+  "description": "Single choice, multiple choice, true/false, fill-in-the-blank, and open-response samples across several subjects.",
+  "subject": "Mixed",
+  "level": "Elementary",
+  "items": [
+    {
+      "type": "single",
+      "q": "What is the capital of France?",
+      "a": [
+        "Madrid",
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Paris is the capital city of France.",
+      "language": "en-US",
+      "subject": "Social Studies",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "Which planet is known as the Red Planet?",
+      "a": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "Mars looks red because of iron oxide (rust) on its surface.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "What is 6 × 7?",
+      "a": [
+        "13",
+        "36",
+        "42",
+        "48"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "6 × 7 = 42.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 3",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "Which word is an adjective in 'The bright sun warmed the sand.'?",
+      "a": [
+        "sand",
+        "sun",
+        "bright",
+        "warmed"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "'Bright' describes the noun 'sun', so it is an adjective.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 3",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "Which ocean is the largest on Earth?",
+      "a": [
+        "The Indian Ocean",
+        "The Atlantic Ocean",
+        "The Pacific Ocean",
+        "The Arctic Ocean"
+      ],
+      "k": 2,
+      "difficulty": 2,
+      "tip": "The Pacific Ocean is the largest and deepest ocean.",
+      "language": "en-US",
+      "subject": "Geography",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "How many continents are there on Earth?",
+      "a": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "The seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+      "language": "en-US",
+      "subject": "Geography",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "Which of these is a renewable source of energy?",
+      "a": [
+        "Coal",
+        "Wind",
+        "Oil",
+        "Natural gas"
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Wind is naturally replaced, so it is renewable. Coal, oil, and natural gas are nonrenewable.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "single",
+      "q": "What is 1/2 of 18?",
+      "a": [
+        "36",
+        "8",
+        "6",
+        "9"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "18 ÷ 2 = 9.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 3",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are prime numbers?",
+      "a": [
+        "15",
+        "7",
+        "11",
+        "9",
+        "2",
+        "4"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "difficulty": 3,
+      "tip": "A prime number has exactly two factors: 1 and itself. 2, 7, and 11 are prime; 4, 9, and 15 are not.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are renewable resources?",
+      "a": [
+        "Sunlight",
+        "Natural gas",
+        "Coal",
+        "Oil",
+        "Wind"
+      ],
+      "correctIndices": [
+        0,
+        4
+      ],
+      "difficulty": 3,
+      "tip": "Sunlight and wind are replaced naturally. Fossil fuels take millions of years to form.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are parts of a plant cell?",
+      "a": [
+        "Feather",
+        "Nucleus",
+        "Skull",
+        "Cell membrane only",
+        "Cell wall",
+        "Chloroplast"
+      ],
+      "correctIndices": [
+        1,
+        4,
+        5
+      ],
+      "difficulty": 3,
+      "tip": "Plant cells have a cell wall, chloroplasts, and a nucleus, among other parts.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 6",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are verbs?",
+      "a": [
+        "quickly",
+        "table",
+        "think",
+        "run",
+        "jump",
+        "happy"
+      ],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "difficulty": 2,
+      "tip": "Verbs show actions or states of being: run, jump, and think are verbs.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 3",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are continents?",
+      "a": [
+        "Pacific",
+        "Africa",
+        "Europe",
+        "London",
+        "Brazil",
+        "Asia"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        5
+      ],
+      "difficulty": 2,
+      "tip": "Africa, Asia, and Europe are continents; Brazil is a country, the Pacific is an ocean, and London is a city.",
+      "language": "en-US",
+      "subject": "Geography",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "boolean",
+      "q": "True or false: The Earth orbits the Sun.",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Earth revolves around the Sun once about every 365 days.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "boolean",
+      "q": "True or false: Sound can travel through empty space where there is no air.",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "Sound needs a material such as air, water, or a solid to travel. Empty space is silent.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "boolean",
+      "q": "True or false: 0.5 is greater than 0.45.",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "0.5 equals 0.50, which is greater than 0.45.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "boolean",
+      "q": "True or false: A noun is a person, place, thing, or idea.",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Nouns name people, places, things, or ideas, such as teacher, park, book, and kindness.",
+      "language": "en-US",
+      "subject": "English Language Arts",
+      "level": "Grade 3",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "boolean",
+      "q": "True or false: The Declaration of Independence was adopted in 1776.",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "The Declaration of Independence was adopted on July 4, 1776.",
+      "language": "en-US",
+      "subject": "Social Studies",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "text",
+      "q": "How many days are in a leap year?",
+      "answers": [
+        "366",
+        "366 days"
+      ],
+      "difficulty": 2,
+      "tip": "A leap year has 366 days because February has 29 days.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "text",
+      "q": "What is the capital of Japan?",
+      "answers": [
+        "Tokyo"
+      ],
+      "difficulty": 1,
+      "tip": "Tokyo is the capital of Japan.",
+      "language": "en-US",
+      "subject": "Geography",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "text",
+      "q": "Write 1/2 as a decimal.",
+      "answers": [
+        "0.5",
+        "0.50"
+      ],
+      "difficulty": 2,
+      "tip": "1 ÷ 2 = 0.5.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "subjective",
+      "q": "Explain how to solve 5 + 3 × 2. Show your steps.",
+      "modelAnswer": "Multiply first: 3 × 2 = 6. Then add: 5 + 6 = 11.",
+      "rubric": "Full credit: answer 11 with the order of operations explained. Partial credit: answer 11 only.",
+      "difficulty": 4,
+      "tip": "Use the order of operations: multiplication before addition.",
+      "language": "en-US",
+      "subject": "Math",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "subjective",
+      "q": "Describe one thing you can do at school to help protect the environment and explain why it helps.",
+      "modelAnswer": "Example: I can put paper and plastic in the recycling bin. This helps reduce waste and saves natural resources because recycled materials can be used again.",
+      "rubric": "Full credit: a clear action plus a correct reason it helps the environment. Partial credit: an action without a reason.",
+      "difficulty": 4,
+      "tip": "Think about reducing waste, saving energy, or reusing materials.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 4",
+      "bank": "Open Question Types - Sample"
+    },
+    {
+      "type": "subjective",
+      "q": "Explain why the Sun appears to move across the sky during the day.",
+      "modelAnswer": "The Sun does not actually move around Earth. Earth rotates on its axis from west to east, so the Sun seems to rise in the east, cross the sky, and set in the west.",
+      "rubric": "Full credit: explains that Earth rotates and connects that to the Sun's apparent motion. Partial credit: mentions Earth's rotation without the connection.",
+      "difficulty": 4,
+      "tip": "Think about Earth's rotation on its axis.",
+      "language": "en-US",
+      "subject": "Science",
+      "level": "Grade 5",
+      "bank": "Open Question Types - Sample"
+    }
+  ]
+}

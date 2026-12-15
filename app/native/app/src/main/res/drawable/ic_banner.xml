@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LearnOnTV 电视横幅（Android TV Banner）：深色底 + 品牌标记与标题条 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0A0F1C"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M0,0 H320 V180 H0 Z"
+        android:fillAlpha="0.25" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M46,50 H90 A18,18 0 0 1 108,68 V112 A18,18 0 0 1 90,130 H46 A18,18 0 0 1 28,112 V68 A18,18 0 0 1 46,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,68 H60 V104 H88 V114 H50 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M76,68 L94,77 L76,86 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,72 H282 V86 H130 Z" />
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M130,100 H238 V112 H130 Z" />
+</vector>
