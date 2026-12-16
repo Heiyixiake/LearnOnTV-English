@@ -513,9 +513,6 @@ html:not(.tv-device) .quiz-foot { margin-top: 14px; }
  * ===================================================================== */
 body.on-welcome .topbar, body.on-welcome .update-tip { display: none !important; }
 body.on-welcome #stage { height: 100vh; padding: 4rem 7rem; }
-/* English welcome copy is longer: keep the whole stage flex-centred with a bounded card so the QR column never overflows the top on 1080p TVs */
-html.tv-device body.on-welcome #stage { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; }
-html.tv-device body.on-welcome #stage > .screen.active { height: 100%; max-height: 100%; overflow: hidden; }
 body.on-welcome #stage > .screen.active { width: 100%; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; }
 .welcome-wrap { width: 100%; max-width: 150rem; margin: 0 auto; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; }
 .welcome-copy { -webkit-flex: 1; flex: 1; min-width: 0; padding-right: 6rem; }
