@@ -513,6 +513,9 @@ html:not(.tv-device) .quiz-foot { margin-top: 14px; }
  * ===================================================================== */
 body.on-welcome .topbar, body.on-welcome .update-tip { display: none !important; }
 body.on-welcome #stage { height: 100vh; padding: 4rem 7rem; }
+/* English welcome copy is longer: keep the whole stage flex-centred with a bounded card so the QR column never overflows the top on 1080p TVs */
+html.tv-device body.on-welcome #stage { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; }
+html.tv-device body.on-welcome #stage > .screen.active { height: 100%; max-height: 100%; overflow: hidden; }
 body.on-welcome #stage > .screen.active { width: 100%; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; }
 .welcome-wrap { width: 100%; max-width: 150rem; margin: 0 auto; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; }
 .welcome-copy { -webkit-flex: 1; flex: 1; min-width: 0; padding-right: 6rem; }
@@ -531,6 +534,13 @@ body.on-welcome #stage > .screen.active { width: 100%; -webkit-align-items: cent
 .welcome-steps li b { position: absolute; left: 0; top: 0; width: 3.2rem; height: 3.2rem; line-height: 3.2rem; border-radius: 50%; text-align: center; font-size: 1.6rem; font-weight: 700; background: #EFEFEF; color: #333333; }
 .welcome-qr-url { margin: 1.4rem 0 0; font-size: 1.2rem; line-height: 1.4; color: #8A8A8A; word-break: break-all; }
 .welcome-qr-url:empty { display: none; }
+/* English edition: compact QR card on TV so the vertically-centred column fits above the fold */
+html.tv-device .welcome-qr-card { padding: 1.6rem; }
+html.tv-device .welcome-qr, html.tv-device .welcome-qr img, html.tv-device .welcome-qr canvas { width: 21rem; height: 21rem; margin-bottom: 1rem; }
+html.tv-device .welcome-qr-title { font-size: 1.9rem; margin-bottom: 1rem; }
+html.tv-device .welcome-steps li { font-size: 1.45rem; line-height: 1.35; min-height: 2.6rem; margin-bottom: 0.7rem; padding-left: 3.8rem; }
+html.tv-device .welcome-steps li b { width: 2.6rem; height: 2.6rem; line-height: 2.6rem; font-size: 1.35rem; }
+html.tv-device .welcome-qr-url { font-size: 1.05rem; margin-top: 0.8rem; }
 html.tv-device[data-mode="light"] .welcome-title { color: #1E1E1E; }
 html.tv-device[data-mode="light"] .welcome-sub { color: #4A4A4A; }
 html.tv-device[data-mode="light"] .welcome-eyebrow, html.tv-device[data-mode="light"] .welcome-note { color: #7A7A7A; }
